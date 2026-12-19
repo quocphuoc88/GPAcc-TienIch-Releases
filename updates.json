@@ -3,16 +3,6 @@
     "tien-ich@gpacc.local": {
       "updates": [
         {
-          "version": "0.60.2",
-          "update_link": "https://github.com/quocphuoc88/GPAcc-TienIch-Releases/releases/download/v0.60.2/gpacc-tien-ich-0.60.2.xpi",
-          "update_hash": "sha256:2c53e2417c8519610448d8894b137cd6b7fe784dd410075f0a33125d3915823f",
-          "applications": {
-            "gecko": {
-              "strict_min_version": "140.0"
-            }
-          }
-        },
-        {
           "version": "0.64.0",
           "update_link": "https://github.com/quocphuoc88/GPAcc-TienIch-Releases/releases/download/v0.64.0/gpacc-tien-ich-0.64.0.xpi",
           "update_hash": "sha256:c7e49eefa06b5af0c047cef355b97da9c6566b400b10532af33028ae9853f0a6",
@@ -96,6 +86,16 @@
           "version": "0.71.0",
           "update_link": "https://github.com/quocphuoc88/GPAcc-TienIch-Releases/releases/download/v0.71.0/gpacc-tien-ich-0.71.0.xpi",
           "update_hash": "sha256:cc7a1fb79922f4ec09b108c18a324f1fdbec64eec2e9ab69336fd8f1550439f7",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "140.0"
+            }
+          }
+        },
+        {
+          "version": "0.72.0",
+          "update_link": "https://github.com/quocphuoc88/GPAcc-TienIch-Releases/releases/download/v0.72.0/gpacc-tien-ich-0.72.0.xpi",
+          "update_hash": "sha256:e96a766ee8cd5613c009ef9d3dceeb187ac3d0bcf34a13a7c0d53a9e2c0f1974",
           "applications": {
             "gecko": {
               "strict_min_version": "140.0"
